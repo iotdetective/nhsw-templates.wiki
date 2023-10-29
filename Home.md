@@ -34,7 +34,9 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 **Attachment**: _A supplementary document provided to the court to help support evidence being presented within the affidavit, or further clarify the specific items to be searched for or seized within the requested search warrant.  Attachments are often used as the space provided within the search warrant form issued by the NH court is character limited._
 
-**In-Camera Review**: The process by which a Judge res
+**In-Camera Review**: _The process by which a Judge reviews records privately to determine what can be used in a criminal proceeding or what can be released publicly._
+
+**Inventory**: _Is generally a list or receipt of the items seized pursuant to a search warrant, or by some other authorized method._
 
 **Motion to Seal**: _Within NH, it is the affiant's responsibility to ensure that affidavits or attachments containing "Confidential Information" are either properly redacted or accompanied by a separate motion to seal.  Motion's to seal can be filed when there is confidential information, such as information pertaining to a juvenile case, or when there is a risk that the integrity of the ongoing investigation will be adversely affected if the information contained within the affidavit, warrant, or any attachments were released to the public.  Often, if there is articulable concern for the possibility of destruction or falsifying of physical evidence, witness tampering, or that the suspect may flee this would be important information to include in your motion._
 
@@ -42,8 +44,15 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 **Order for Specific Disclosure**: _These types of orders are generally issued in cases involving medical or mental health records, and orders the responsive records to be delivered to the court with jurisdiction for an in-camera review of the records by a Judge.  The Judge then determines, based on the information presented within the affidavit, what information from these records should be released to the investigator to support their investigation and potential prosecution._
 
-**Preservation**:
+**Preservation Request**: _A formal letter, written on department letterhead, requesting that an online service provider, ESP or ISP retain records pursuant to 18 USC 2703(f).  The period of retention of records initially is 90 days, with the ability to request one 90 day extension._
 
-**Return**:
+**Return**: _A document which certifies that the warrant was executed and provides a copy of the inventory of items seized pursuant to the search warrant.  The warrant return, by NH Statute, must be filed with 7 days of receiving the search warrant.  When the return is filed, the search warrant then becomes a public document unless a motion to seal is separately filed with the court._
+
+**Search**: _A search occurs when there is an infringement on and individual’s reasonable right to privacy by an authorized agent of the government, specifically, in our case, the police._
+
+**Seizure**: _The taken of an item or records so that they may be utilized as evidence in a criminal proceeding.  A seizure can also be of a person, and in the case of a search warrant, this seizure might be relative to their DNA sample through obtaining buccal swabs, or of taking blood in the event of a felony level DUI investigation._
+
+### Legal Principles
+
 
 
