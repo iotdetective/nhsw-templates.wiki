@@ -26,19 +26,21 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 ### Terms & Definitions
 
-**Affiant**: Is simply the individual who is swearing to the document being presented before the court, generally this document is the affidavit or probable cause statement, or the warrant application.
+**Affiant**: _Is simply the individual who is swearing to the document being presented before the court, generally this document is the affidavit or probable cause statement, or the warrant application._
 
-**Affidavit**: An affidavit is a written statement confirmed by oath or affirmation, which is used within the courts.  Generally, in New Hampshire, affidavits can also be referred to as probable cause statements, as they are generally used by the courts to make a probable cause determination based on the officer's written statements to the court.
+**Affidavit**: _An affidavit is a written statement confirmed by oath or affirmation, which is used within the courts.  Generally, in New Hampshire, affidavits can also be referred to as probable cause statements, as they are generally used by the courts to make a probable cause determination based on the officer's written statements to the court._
 
-**Application**: The application is the document which is attached to the affidavit and search warrant itself, and describes the reason for the requested search warrant, the person or items to be searched or seized, the location of the search to be conducted, and introduces the affiant.
+**Application**: _The application is the document which is attached to the affidavit and search warrant itself, and describes the reason for the requested search warrant, the person or items to be searched or seized, the location of the search to be conducted, and introduces the affiant._
 
-**Attachment**:
+**Attachment**: _A supplementary document provided to the court to help support evidence being presented within the affidavit, or further clarify the specific items to be searched for or seized within the requested search warrant.  Attachments are often used as the space provided within the search warrant form issued by the NH court is character limited._
 
-**Motion to Seal**:
+**In-Camera Review**: The process by which a Judge res
 
-**Non-Disclosure Order**:
+**Motion to Seal**: _Within NH, it is the affiant's responsibility to ensure that affidavits or attachments containing "Confidential Information" are either properly redacted or accompanied by a separate motion to seal.  Motion's to seal can be filed when there is confidential information, such as information pertaining to a juvenile case, or when there is a risk that the integrity of the ongoing investigation will be adversely affected if the information contained within the affidavit, warrant, or any attachments were released to the public.  Often, if there is articulable concern for the possibility of destruction or falsifying of physical evidence, witness tampering, or that the suspect may flee this would be important information to include in your motion._
 
-**Order for Specific Disclosure**:
+**Non-Disclosure Order**: _Typically, electronic service providers, internet service providers, and other businesses generally indicate that they will inform their client or customer of the existence of any search warrant or other legal process served on the provider.  This allows for the client or customer to file an objection with the court and will often slow the process of receiving responsive data and notifies the offender that he or she is being investigated.  Generally, if you intend to file a motion to seal with your search warrant, a separate non-disclosure order should be provided for issuance by the Judge as well._
+
+**Order for Specific Disclosure**: _These types of orders are generally issued in cases involving medical or mental health records, and orders the responsive records to be delivered to the court with jurisdiction for an in-camera review of the records by a Judge.  The Judge then determines, based on the information presented within the affidavit, what information from these records should be released to the investigator to support their investigation and potential prosecution._
 
 **Preservation**:
 
