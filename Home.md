@@ -5,7 +5,11 @@ Welcome to the New Hampshire Search Warrant templates (nhsw-templates) repositor
 ## New Hampshire Specific Resources:
 
 [Search Warrant Form (PDF)](https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2021-11/nhjb-2372-ds.pdf)
+
 [Search Warrant Return (PDF)](https://www.courts.nh.gov/sites/g/files/ehbemt471/files/documents/2021-12/nhjb-3128-ds.pdf)
+
 [New Hampshire Revised Statutes Online](http://www.gencourt.state.nh.us/rsa/html/indexes/default.html)
+
 [NH Search and Arrest Warrant Training Video](https://livestream.com/accounts/27391460/events/9905851/videos/226795333)
+
 [Other NH Court Search Warrant Resources](https://www.courts.nh.gov/resources/law-enforcement/new-warrant-process)
