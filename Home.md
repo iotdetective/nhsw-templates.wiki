@@ -46,13 +46,15 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 **Preservation Request**: _A formal letter, written on department letterhead, requesting that an online service provider, ESP or ISP retain records pursuant to 18 USC 2703(f).  The period of retention of records initially is 90 days, with the ability to request one 90 day extension._
 
-**Probable Cause**: _Probable cause for a search warrant is distinctly different than probable cause for arrest.  The probable cause standard for a search includes probable cause to believe that a crime has been committed; probable cause to believe that evidence of that crime exists; and probable cause to believe that this same evidence will presently be found in a particular location.  More generally, "Probable cause exists if a person of ordinary caution would justifiably believe that what is sought will be found through the proposed search and will aid in a particular apprehension or conviction."_ [2020 NH Attorney Generals Manual (Pg. 49)](https://www.doj.nh.gov/criminal/documents/law-enforcement-manual.pdf)
+**Probable Cause**: _Probable cause for a search warrant is distinctly different than probable cause for arrest.  The probable cause standard for a search includes probable cause to believe that a crime has been committed; probable cause to believe that evidence of that crime exists; and probable cause to believe that this same evidence will presently be found in a particular location.  More generally, "Probable cause exists if a person of ordinary caution would justifiably believe that what is sought will be found through the proposed search and will aid in a particular apprehension or conviction."_ [2020 NH Attorney Generals Law Enforcement Manual (Pg. 49)](https://www.doj.nh.gov/criminal/documents/law-enforcement-manual.pdf)
 
 **Return**: _A document which certifies that the warrant was executed and provides a copy of the inventory of items seized pursuant to the search warrant.  The warrant return, by NH Statute, must be filed with 7 days of receiving the search warrant.  When the return is filed, the search warrant then becomes a public document unless a motion to seal is separately filed with the court._
 
 **Search**: _A search occurs when there is an infringement on and individual’s reasonable right to privacy by an authorized agent of the government, specifically, in our case, the police._
 
 **Seizure**: _The taken of an item or records so that they may be utilized as evidence in a criminal proceeding.  A seizure can also be of a person, and in the case of a search warrant, this seizure might be relative to their DNA sample through obtaining buccal swabs, or of taking blood in the event of a felony level DUI investigation._
+
+**Suppression**: _An act or ruling of the court in limiting the use of evidence collected **illegally** in a criminal proceeding.  Generally, there are a lot of suppression issues that can occur in cases where a search warrant is not obtained at all, or not obtained in a timely fashion, or it was not clear within the warrant that the item was to be seized._
 
 ### Legal Principles
 
@@ -62,3 +64,4 @@ The topics of Search & Seizure, and their intricacies, are beyond the scope of t
 * [New Hampshire Constitution - Part 1, Article 19](https://www.nh.gov/glance/bill-of-rights.htm#:~:text=19.,papers%2C%20and%20all%20his%20possessions.)
 * [New Hampshire Revised Statutes Annotated 595-A](https://www.gencourt.state.nh.us/rsa/html/LIX/595-A/595-A-mrg.htm)
 
+Really, it all comes down to particularity described within the warrant affidavit and of the places or people to be searched and the items to be seized.  If we, as investigators, do not lay out a clear and concise scope within our warrants than we risk losing the ability to utilize that evidence in a criminal proceeding later on through suppression.
