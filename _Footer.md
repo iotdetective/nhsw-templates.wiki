@@ -1,3 +1,3 @@
 
 ***
-This repository and Wiki page are intended for use by New Hampshire Law Enforcement Officers, or for educational purposes only.  The repository is a collaboration for efforts between multiples law enforcement agencies and investigators, using the best practices established within the [New Hampshire Attorney General's Manual](https://www.doj.nh.gov/criminal/documents/law-enforcement-manual.pdf) for Law Enforcement Officer.
+This repository and Wiki page are intended for use by New Hampshire Law Enforcement Officers, or for educational purposes only.  The repository is a collaboration for efforts between multiples law enforcement agencies and investigators, using the best practices established within the [New Hampshire Attorney General's Law Enforcement Manual](https://www.doj.nh.gov/criminal/documents/law-enforcement-manual.pdf), 2020 Edition.
