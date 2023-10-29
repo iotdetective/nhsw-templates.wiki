@@ -26,3 +26,22 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 ### Terms & Definitions
 
+**Affiant**: Is simply the individual who is swearing to the document being presented before the court, generally this document is the affidavit or probable cause statement, or the warrant application.
+
+**Affidavit**: An affidavit is a written statement confirmed by oath or affirmation, which is used within the courts.  Generally, in New Hampshire, affidavits can also be referred to as probable cause statements, as they are generally used by the courts to make a probable cause determination based on the officer's written statements to the court.
+
+**Application**: The application is the document which is attached to the affidavit and search warrant itself, and describes the reason for the requested search warrant, the person or items to be searched or seized, the location of the search to be conducted, and introduces the affiant.
+
+**Attachment**:
+
+**Motion to Seal**:
+
+**Non-Disclosure Order**:
+
+**Order for Specific Disclosure**:
+
+**Preservation**:
+
+**Return**:
+
+
