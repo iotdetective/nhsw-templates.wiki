@@ -19,3 +19,10 @@ Welcome to the New Hampshire Search Warrant templates (nhsw-templates) repositor
 [Search.org ISP List](https://www.search.org/resources/isp-list/)
 
 [King County Warrant Resource Center (Non-NH Specific)](https://warrantportal.kingcounty.gov/justTemplates)
+
+# The Basics
+
+The following is a summary of basic principles when learning about, drafting, applying for, and executing search warrants within the State of New Hampshire.  First, we should start out with some terms and definitions you may hear often within the Search Warrant drafting and application process.
+
+### Terms & Definitions
+
