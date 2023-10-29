@@ -46,6 +46,8 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 **Preservation Request**: _A formal letter, written on department letterhead, requesting that an online service provider, ESP or ISP retain records pursuant to 18 USC 2703(f).  The period of retention of records initially is 90 days, with the ability to request one 90 day extension._
 
+**Probable Cause**: _Probable cause for a search warrant is distinctly different than probable cause for arrest.  The probable cause standard for a search includes probable cause to believe that a crime has been committed; probable cause to believe that evidence of that crime exists; and probable cause to believe that this same evidence will presently be found in a particular location.  More generally, "Probable cause exists if a person of ordinary caution would justifiably believe that what is sought will be found through the proposed search and will aid in a particular apprehension or conviction."_ [2020 NH Attorney Generals Manual (Pg. 49)](https://www.doj.nh.gov/criminal/documents/law-enforcement-manual.pdf)
+
 **Return**: _A document which certifies that the warrant was executed and provides a copy of the inventory of items seized pursuant to the search warrant.  The warrant return, by NH Statute, must be filed with 7 days of receiving the search warrant.  When the return is filed, the search warrant then becomes a public document unless a motion to seal is separately filed with the court._
 
 **Search**: _A search occurs when there is an infringement on and individual’s reasonable right to privacy by an authorized agent of the government, specifically, in our case, the police._
@@ -54,5 +56,9 @@ The following is a summary of basic principles when learning about, drafting, ap
 
 ### Legal Principles
 
+The topics of Search & Seizure, and their intricacies, are beyond the scope of this Wiki.  However, there are three main focal points we must consider when applying for a search warrant as a criminal investigator, they include:
 
+* [United States Constitution - 4th Amendment](https://constitution.congress.gov/constitution/amendment-4/)
+* [New Hampshire Constitution - Part 1, Article 19](https://www.nh.gov/glance/bill-of-rights.htm#:~:text=19.,papers%2C%20and%20all%20his%20possessions.)
+* [New Hampshire Revised Statutes Annotated 595-A](https://www.gencourt.state.nh.us/rsa/html/LIX/595-A/595-A-mrg.htm)
 
