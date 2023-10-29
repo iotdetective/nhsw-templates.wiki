@@ -1,0 +1,1 @@
+If you appreciate the efforts put into this Wiki page, please take a look at my [blog](https://iotdetective.net)!
